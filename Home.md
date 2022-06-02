@@ -10,4 +10,4 @@ Welcome to the StockAnalysisInPython wiki!
 4. private으로 변경 (아래 참고)
    https://stackoverflow.com/questions/10065526/github-how-to-make-a-fork-of-public-repository-private
 
-5. 
+5. ret = cpOrder.BlockRequest() 의 return code가 5가 나오는 경우는 어떤건지 확인 필요. 국채선물10년인버스(A176590)를 살려고 하는데 5개를 사게 되면 대략 25만원 상당인데 예수금 이상을 주문할려고 하는건데 잔액 체크로직 의심 필요 
