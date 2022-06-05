@@ -15,8 +15,10 @@ Welcome to the StockAnalysisInPython wiki!
 
 
 # 분봉 데이터 수집 관련
+
 ## PyQT5 인터페이스로 전종목 크롤링 및 sqlite5 db에 저장
-https://koos808.tistory.com/category/Stock/%EC%A3%BC%EA%B0%80%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%88%98%EC%A7%91
-https://github.com/gyusu/Creon-Datareader
+1. https://koos808.tistory.com/category/Stock/%EC%A3%BC%EA%B0%80%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%88%98%EC%A7%91
+2. https://github.com/gyusu/Creon-Datareader
+
 ## 심플 코드 예시
 https://financial-programming.tistory.com/20?category=904938
